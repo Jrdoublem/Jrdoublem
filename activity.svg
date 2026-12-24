@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="258" viewBox="0 0 840 258">
 <rect width="840" height="258" rx="21" fill="#f7f3ff"/>
 <g text-anchor="middle" font-family="Arial,sans-serif" fill="#583780">
-<text x="150" y="48" font-size="36" font-weight="bold">52</text><text x="150" y="73" font-size="18">Contributions</text>
+<text x="150" y="48" font-size="36" font-weight="bold">53</text><text x="150" y="73" font-size="18">Contributions</text>
 <text x="420" y="48" font-size="36" font-weight="bold">22</text><text x="420" y="73" font-size="18">Active days</text>
 <text x="690" y="48" font-size="36" font-weight="bold">4</text><text x="690" y="73" font-size="18">Best streak (days)</text>
 <path stroke="#ddcff2" d="M285 24v50M555 24v50"/>
@@ -396,7 +396,7 @@
 <rect x="804.0" y="129" width="12" height="12" rx="3" fill="#e6dcf6"/>
 <rect x="804.0" y="144" width="12" height="12" rx="3" fill="#e6dcf6"/>
 <rect x="804.0" y="159" width="12" height="12" rx="3" fill="#e6dcf6"/>
-<rect id="d368" x="804.0" y="159" width="12" height="12" rx="3" fill="#b183eb"/>
+<rect id="d368" x="804.0" y="159" width="12" height="12" rx="3" fill="#8851c5"/>
 <g class="snake" opacity="0">
 <g id="s5" transform="translate(-40 0)"><circle r="5.0" fill="#e8a6d3"/>
 </g>
