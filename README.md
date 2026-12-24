@@ -12,6 +12,6 @@ A home for my engineering and IoT projects, built with React and Vite. Try switc
 
 ### ✦ Tools I use
 
-`JavaScript` · `TypeScript` · `React` · `Vite` · `CSS`
+![JavaScript, TypeScript, React, Vite, CSS](https://skillicons.dev/icons?i=js,ts,react,vite,css&theme=light)
 
 [LinkedIn](https://www.linkedin.com/in/jirasudanee-oakkharasinthirawut-ba31712b0)  ·  [More projects](https://github.com/Jrdoublem?tab=repositories)
