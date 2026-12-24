@@ -1,9 +1,5 @@
 ![Hi, I’m Mel! A fourth-year Computer Engineering student.](mel.png)
 
-<p align="center">
-  <img src="typing.svg" width="620" alt="Hi, I’m Mel! I connect sensors to the web, from MQTT messages to dashboards.">
-</p>
-
 I'm **Jirasudanee Oak**, a fourth-year Computer Engineering student at **Sripatum University** in Bangkok. My projects bring together web development and IoT. I like figuring out how to turn raw data into something people can use, like a dashboard that shows how much energy a factory could save.
 
 <p align="center">
